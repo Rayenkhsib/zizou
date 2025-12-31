@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Letter</title>
+    <link rel="stylesheet" href="letter.css">
+</head>
+<body>
+    <div class="letter-content">
+        <button class="center-button" id="playPauseButton" onclick="toggleMusic()">Play Music</button>
+        <p>Dear to zaynoubtyy</p>
+        <h1>New chapter together</h1>
+ <p>
+    As 2025 comes to an end and think about everything we went through this year... the laughter we shared, the quiet moments where we just understood each other and the challenges that taught us patience and strength... rhis year taught me something very important life becomes richer when we share it with people who truly matter… and you are one of those people who makes my life brighter and more meaningful... I want you to know that I see everything in you your strength, your warmth, the way you bring light to those around you without even realizing it sometimes we forget to stop and appreciate the people we truly deserve in our lives and you are someone who deserves all the respect, love and appreciation in the world I hope that as you look back on 2025 you feel proud of everything you went through and all the ways your spirit grew and shone... Now 2026 is in front of us a blank page full of possibilities... I hope it brings you moments that make your heart smile dreams that go beyond what you imagined, and peace that gives you the courage to move forward with confidence. I hope it surrounds you with people who lift you up, challenges that strengthen your soul, and quiet moments that remind you of your true, unmatched value.....Thank you for being part of my life this year for the laughs, the talks, and the understanding that didn’t even need words. Your presence left a mark on my heart that words can’t fully describe and I want you to know I am more grateful than I can ever express..... So here’s to 2026 may it be gentle when it needs to be.. strong when it must be and full of moments that make your soul feel loved, seen, and alive... May it be a year written just for you.... step by step full of warmth, light and everything you truly deserve.....
+
+I LOVE YOU SO MUCH YOU MEAN EVERYTHING TO ME
+ </p>
+        
+<p>Sincerely,<br>your ryountk
+</p>
+    </div>
+    <audio id="myAudio" src="sailorsong.mp3"></audio>
+
+    <script>
+        function toggleMusic() {
+            var audio = document.getElementById("myAudio");
+            var button = document.getElementById("playPauseButton");
+
+            if (audio.paused) {
+                audio.play();
+                button.textContent = "Pause Music"; 
+            } else {
+                audio.pause();
+                button.textContent = "Play Music"; 
+            }
+        }
+
+        function goToPage() {
+            window.location.href = "anotherpage.html"; 
+        }
+    </script>
+</body>
+</body>
+</html>
